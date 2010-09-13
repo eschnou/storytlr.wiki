@@ -19,7 +19,7 @@ h1. Short term roadmap
  * *0.9.6* - federated
    * Implementation of the OStatus stack
 
- * *1.0* -  * When all of the above is done and tested, we may as well bump the release number to 1.0 !
+ * *1.0* -  When all of the above is done and tested, we may as well bump the release number to 1.0 !
 
 h1. Longer term ideas
 
