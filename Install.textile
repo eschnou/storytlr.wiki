@@ -37,7 +37,7 @@ wget http://github.com/downloads/storytlr/core/storytlr-latest.tgz
 
 * Extract the archive
 
-bc. tar -strip-component=1 -zxv -f storytlr-latest.tgz 
+bc. tar --strip-components=1 -zxv -f storytlr-latest.tgz 
 
 h2.  Change permissions
 
