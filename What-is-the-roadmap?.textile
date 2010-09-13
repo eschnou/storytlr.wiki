@@ -2,6 +2,8 @@ __The storytlr short term roadmap and longer term thinking__
 
 h1. Short term roadmap
 
+**You can submit and vote on ideas in the "issue tracker":http://github.com/storytlr/core/issues.**
+
  * *1.0*
    ** 5 minutes super smooth install, as simple as wordpress
    ** Update procedure to make it easy to install upcoming releases
