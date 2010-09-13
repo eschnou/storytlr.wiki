@@ -5,6 +5,7 @@ Storytlr is an open source lifestreaming and micro blogging platform. You can us
 h1. Installation
 
 [[Install]]
+[[Upgrade]]
 [[Getting started]] (after having installed)
 [[Frequently Asked Questions]]
 [[Asking for help]]
