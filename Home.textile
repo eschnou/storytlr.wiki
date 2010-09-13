@@ -1,1 +1,29 @@
-Welcome to the core wiki!
+h1. Storytlr - The open source lifestreaming platform
+
+Storytlr is an open source lifestreaming and micro blogging platform. You can use it for a single user or it can act as a host for many people all from the same installation. More at "storytr.org":http://storytlr.org.
+
+h1. Installation
+
+[[Install]]
+[[Getting started]] (after having installed)
+[[Frequently Asked Questions]]
+
+h1. User how to's
+
+[[How to create your own style?]]
+[[How to use your own domain?]]
+[[How to integrate with Disqus?]]
+[[How to integrate with a blog?]]
+
+h1. Developer how to's
+
+[[How to create new themes?]]
+[[How to create a new plugin?]]
+[[What is the roadmap?]]
+
+h1. About
+
+[[Contributors]]
+[[The story behind Storytlr]]
+[[A list of self hosted storytlr sites]] (add yourself to the list !)
+[[Thank you open source community]]
