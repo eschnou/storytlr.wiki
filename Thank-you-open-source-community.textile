@@ -1,0 +1,23 @@
+h1. Special thanks to the Open Source world!
+
+Storytlr is powered by the following tools, services and libraries. Thanks to all
+the contributors behind these projects !
+
+<ul>
+<li><a href="http://www.ubuntu.com/products/WhatIsUbuntu/serveredition">Ubuntu Server</a></li>
+<li><a href="http://httpd.apache.org/">Apache</a></li>
+<li><a href="http://dev.mysql.com/">MySQL</a></li>
+<li><a href="http://www.php.net/">PHP 5</a></li>
+<li><a href="http://framework.zend.com/">Zend Framework</a></li>
+<li><a href="http://www.prototypejs.org/">Prototype JS Framework</a></li>
+<li><a href="http://script.aculo.us/">Scriptaculous</a></li>
+<li><a href="http://mootools.net/">Mootools</a></li>
+<li><a href="http://www.huddletogether.com/projects/lightbox/">Lightbox</a></li>
+<li><a href="http://mjijackson.com/shadowbox/">Shadowbox</a></li>
+<li><a href="http://tinymce.moxiecode.com/">Tiny mce</a></li>
+<li><a href="http://www.jeroenwijering.com/">Jeroen Wijering Flash player</a></li>
+<li><a href="http://flash-mp3-player.net/">Neolao flash based MP3 player</a></li>
+<li><a href="http://www.stickmanlabs.com">Accordion Javascript</a></li>
+<li><a href="http://code.google.com/p/calendardateselect">Calendar Date Select Javascript</a></li>
+<li><a href="http://www.pinvoke.com/">Pinvoke's Diagona Icons</a></li>
+</ul>
