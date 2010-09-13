@@ -1,0 +1,14 @@
+__The questions that keep on being asked__
+
+h1. Installation FAQ
+
+__You can also search in the 'Issues' section to see if your problem is not a bug or a known issue. We also keep track of user's frequently asked questions there. You can browse the "issue list":http://github.com/storytlr/core/issues.__
+
+*1. Close registration to the site*
+Open the config.in file in the protected/config folder and change `app.closed` to 1.
+
+*2. Switch to a multi-user installation*
+Open the config.in file in the protected/config folder and comment the app.user setting with a semi-column i.e. `;app.user`
+
+*3. Turn on debug messages for development*
+Open the config.in file in the protected/config folder and change `debug` to 1.
