@@ -3,16 +3,15 @@ __The storytlr short term roadmap and longer term thinking__
 h1. Short term roadmap
 
  * *1.0*
-   * 5 minutes super smooth install, as simple as wordpress
-   * Update procedure to make it easy to install upcoming releases
-   * Cron-less mode which is 'enough' for basic one user setup
+   ** 5 minutes super smooth install, as simple as wordpress
+   ** Update procedure to make it easy to install upcoming releases
 
  * *1.1*
-   * A REST API (Probably AtomPub based) 
-   * Support for Activitystreams output as atom feed and import
+   ** A REST API (Probably AtomPub based) 
+   ** Support for Activitystreams output as atom feed and import
 
  * *1.2*
-   * Implementation of the OStatus stack
+   ** Implementation of the OStatus stack
 
 h1. Longer term ideas
 
