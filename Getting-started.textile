@@ -1,4 +1,4 @@
-__summary Getting started__
+__Helping you in your first steps as a storytlr user__
 
 h1. Getting started!
 
