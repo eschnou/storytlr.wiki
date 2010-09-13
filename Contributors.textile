@@ -1,0 +1,11 @@
+* Laurent Eschenauer
+ ** "http://eschnou.com":http://eschnou.com
+ ** "@eschnou":http://twitter.com/eschnou
+
+* Alard Weisscher
+ ** "http://alardw.com":http://alardw
+ ** "@alardw":http://twitter.com/alardw
+
+* John Hobbs
+ ** "http://lifestream.velvetcache.org/":http://lifestream.velvetcache.org/
+ ** "@jmhobbs":http://twitter.com/jmhobbs
