@@ -1,0 +1,13 @@
+h1. The storytlr initiative
+
+h2. Our team
+
+Storytlr is not a startup, just a fun project that we are building during our free time. We were initialy a two people team, based in Belgium & The Netherlands: "eschnou":http://eschno.com our PHP Wizard and "alardw":http://alardw.com the CSS Ninja. Since them, more developers have been [[ contributing|Contributors ]].
+
+h2. Our project
+
+In spring 2008, we saw "this video":http://www.youtube.com/watch?v=ra8O0e9iEsc from "Loic Lemeur":http://loiclemeur.com who was asking about a way to help him build _'the centralized me'_. We liked the idea because it sounded like reinventing the good old 'personal page', realizing that a blog can only capture one angle of what we did online. More over, we felt that this page had to be personal, and not yet another profile page locked in a social network, and plastered with company branding. *Storytlr brings you just that, a platform to build the centralized you, and it is really about you, not about us.*
+
+Loic also gave us another idea in "this post":http://loiclemeur.com/english/2008/07/dear-youtube-fr.html, where he explains that he 'lost' all his youtube videos ! We felt the same when we realized that our Twitter archives were not available due to Twitter downtimes. This brought us to the conclusion that we needed to 'own' our data. We needed a way to easily archive our online data and even back it up. *In Storytlr, you own your data, you can download all of it whenever you want.* Storytlr being an open source platform means that this data is where you want it to be.
+
+Finally we realized that our flow of Twitter messages, Flickr photos, Qik videos were in fact telling a story, the story of our daily lives, and that sometimes we wanted to "repackage":http://eschnou.com/story/view/id/1 this story in a nice format (beyond a photo album) to share it with friends. So we decided to *make it really easy to mashup all these activities into a compelling story that is easy to share.*
