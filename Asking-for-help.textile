@@ -1,0 +1,8 @@
+h1. Need help ? Get in touch with our community !
+
+Below is a list of the various places where you could interact some members of the storytlr community:
+
+* "Mailing list":http://groups.google.com/group/storytlr-discuss
+* "Issue tracker":http://github.com/storytlr/core/issues
+* #storytlr tag on twitter & status.net
+* irc: #storytlr on chat.freenode.net for real time discussion
