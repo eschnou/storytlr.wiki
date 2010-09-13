@@ -12,65 +12,72 @@ If you use IRC, you can also check #storytlr on chat.freenode.net for real time 
 
 h2. Check the Requirements
 
-You'll need several things:
+You'll need several things to run storytlr. If you are on a shared host like Bluehost, this is already installed for you. If you are running your own linux/windows server, you'll have to instal lthem.
 
-  * "PHP5":http://www.php.net/
-  * "MySQL":http://www.mysql.com/
-  * "mcrypt":http://www.php.net/manual/en/book.mcrypt.php
-  * "PDO":http://www.php.net/manual/en/book.pdo.php
-  * "Zend Framework":http://framework.zend.com/
-  * "Tidy":http://www.php.net/manual/en/book.tidy.php
+* A web server running PHP and a MySQL database server
+  ** "Apache2":http://httpd.apache.org/
+  ** "PHP5":http://www.php.net/
+  ** "MySQL":http://www.mysql.com/
+* Additional PHP modules 
+  ** "mcrypt":http://www.php.net/manual/en/book.mcrypt.php
+  ** "PDO":http://www.php.net/manual/en/book.pdo.php
+  ** "Curl":http://php.net/manual/en/book.curl.php
 
-If you find something not on this list, let us know.
+If you install storytlr from the repository instead of a packaged release, then you will also need to download the "Zend Framework":http://framework.zend.com/ library and place it in your PHP include path.
 
-h2. Download, unpack, link and set file permissions
+h2. Download and unpack
 
-* Prepare the domain or subdomain in your bluehost cpanel. For example, you may want to create the subdomain *live.eschnou.com*, and map it to the folder *public_html/live*.
+* Prepare the domain or subdomain in your bluehost cpanel. For example, you may want to create the subdomain *live.example.com*, and map it to the folder *public_html/live*.
 
 * Connect through SSH, navigate to that folder and download the storytlr package 
 
-bc. wget http://storytlr.googlecode.com/files/storytlr-0.9.2.tgz
+bc. ssh <user@host>
+cd ~/public_html/live/
+wget http://github.com/downloads/storytlr/core/storytlr-latest.tgz
 
 * Extract the archive
 
-bc. tar -zxvf storytlr-0.9.2.tgz 
+bc. tar -strip-component=1 -zxv -f storytlr-latest.tgz 
 
+h2.  Change permissions
 
-__Ok, if you are on bluehost, you are done for this section, however, if you have a regular linux box, you probably need to change permissions to the temp/, upload/, logs/ and feeds/ folders. They should be write accessible to the www user (or www-data, or apache, depending of your system).__
+**If you are on bluehost or another similar shared host, you kan skip this section.**
+
+If you have a regular linux box, you need to make various folders wrote accessible to the www user. You could make the whole storytlr/ folder write accessible to the www user, but if you want to change permissions only of the absolutely minimum required folders, here is the list:
+* These must be always write accessible:
+** feeds/
+** protected/temp/
+** protected/logs/
+** protected/upload/
+* These must be write accessible during the install process (and any further upgrade process):
+** protected/install
+** protected/config
 
 h2. Prepare the database
 
 * Go to your cpanel, and create a new database (e.g. storytlr). Create a new user (e.g default), set a user password (e.g. `******`), and grant all privileges to that user of the storytlr database.
 
-* Prepare the database by executing the install script provided
-
-bc. cd protected/install/
-mysql -u default -p -D storytlr < database.sql 
-
 h2. Configure storytlr
 
-* Go to the config/ folder, and make a copy of the provided config sample file to config.ini 
+* Open a browser and navigate to your site (e.g. http://live.example.com). You should be greeted by the storytlr install wizard.
 
-bc. cd protected/config/
-cp config.ini.sample config.ini
+* The install wizard will check if you have all required software and file permissions to install storytlr. If you see something in red, you need to fix it before moving ahead with the install.
 
-* Edit the config file. Add your database credentials, change the cookie secret key, and set the correct host name (web.host property)
+* Fill in the form with the database account you created earlier. Pick a username and a password. If you want to use the Flickr API or the Google Maps API, you need to provide your developer keys. (This can be done later by editing the **protected/config/config.ini** file).
 
-__You should now be able to browse to your site (e.g. http://live.eschnou.com) and see the storytlr timeline._
+* Click install... and if all goes well you will see a success message with links toward your new storytlr page and the admin account.
 
-h2. Change your password !
-
-* A default user is created, with login: *admin* and password: *storytlr*. Change that password as soon as possible.
+* For your first steps unsing storytlr, you want want to check out our [[Getting started]] guide.
 
 h2. Updating Your Sources
 
-Storytlr doesn't automatically update itself, so you will need to help it out.
+Storytlr enable you to import data from other services (e.g. Twitter). This is a one-shot import. If you want to continuously check for new data and keep on updating your storytlr, you'll need a bit more configuration.
 
 The file **/protected/tools/update.php** is a command line PHP script that will update a single user's sources.
 
 To try it, run:
 
-bc. $ php5 protected/tools/update.php admin
+bc. $ php5 protected/tools/update.php <username>
 
 To make this update regularly, you'll need to set up a "cron job":http://www.unixgeeks.org/security/newbie/unix/cron-1.html, sometimes called a scheduled task by web hosts.
 
@@ -82,6 +89,6 @@ bc. */15 * * * * /usr/bin/php5 /home/jmhobbs/storytlr/protected/tools/update.php
 Note that your cron job will differ, paths to PHP and your source code are dependent on the host.  Please check with your hosting company if you have trouble setting up a cron job.
 
 h2. Please note
-  * By default your site is a single user installation. Check the FAQ to change to a multi-user installation.
-  * By default registration to the site is closed. Check the FAQ to change to allow registration.
+  * By default your site is a single user installation. Check the [[Frequently Asked Questions]] to change to a multi-user installation.
+  * By default registration to the site is closed. Check the [[Frequently Asked Questions]] to change to allow registration.
   * If you have troubles, set debug = 1 in config.ini for error logging
