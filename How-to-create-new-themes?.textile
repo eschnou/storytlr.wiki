@@ -1,7 +1,7 @@
-# In the `themes` folder duplicate the folder `classic` and rename to a new theme name.
+# In the *themes* folder duplicate the folder *classic* and rename to a new theme name.
 # In the config.ini file of the new theme folder add author, version, title, description and the nr of tabs (i.e. pages) visible in your theme. The rest of the pages will be available in a dropdown list. 
 # You can make title, subtitle, sidebar_border background, link, sidebar_text and sidebar_header colors editable by the user. Remove items to not allow editing.
-# Change the style sheet. You can decide to inherit the `public.css` making it easier to change the high level look and feel. After inheriting you can override any class or id from the `public.css` in this stylesheet. Alternatively you can start from scratch instead.
+# Change the style sheet. You can decide to inherit the *public.css* making it easier to change the high level look and feel. After inheriting you can override any class or id from the *public.css* in this stylesheet. Alternatively you can start from scratch instead.
 # Include any images you want to include in the images folder. 
 # Replace the screenshot in png format in the theme folder with the dimensions 240px wide and 187px high.
 # That's it. Themes are auto discovered so should appear automagically in Configure -> Design. 
