@@ -1,0 +1,87 @@
+__Installing storytlr on your own system.__
+
+h1. Installation instructions
+
+Below are generic instructions on how to install storytlr. These instructions have been tested on a Bluehost box. Feel free to comment if you have issues with other providers and we'll update the instructions.
+
+h2. Need Help?
+
+If you need help, please use the "the mailing list":http://groups.google.com/group/storytlr-discuss or search the "issues":http://github.com/storytlr/core/issues.
+
+If you use IRC, you can also check #storytlr on chat.freenode.net for real time discussion.
+
+h2. Check the Requirements
+
+You'll need several things:
+
+  * "PHP5":http://www.php.net/
+  * "MySQL":http://www.mysql.com/
+  * "mcrypt":http://www.php.net/manual/en/book.mcrypt.php
+  * "PDO":http://www.php.net/manual/en/book.pdo.php
+  * "Zend Framework":http://framework.zend.com/
+  * "Tidy":http://www.php.net/manual/en/book.tidy.php
+
+If you find something not on this list, let us know.
+
+h2. Download, unpack, link and set file permissions
+
+* Prepare the domain or subdomain in your bluehost cpanel. For example, you may want to create the subdomain *live.eschnou.com*, and map it to the folder *public_html/live*.
+
+* Connect through SSH, navigate to that folder and download the storytlr package 
+
+bc. wget http://storytlr.googlecode.com/files/storytlr-0.9.2.tgz
+
+* Extract the archive
+
+bc. tar -zxvf storytlr-0.9.2.tgz 
+
+
+__Ok, if you are on bluehost, you are done for this section, however, if you have a regular linux box, you probably need to change permissions to the temp/, upload/, logs/ and feeds/ folders. They should be write accessible to the www user (or www-data, or apache, depending of your system).__
+
+h2. Prepare the database
+
+* Go to your cpanel, and create a new database (e.g. storytlr). Create a new user (e.g default), set a user password (e.g. `******`), and grant all privileges to that user of the storytlr database.
+
+* Prepare the database by executing the install script provided
+
+bc. cd protected/install/
+mysql -u default -p -D storytlr < database.sql 
+
+h2. Configure storytlr
+
+* Go to the config/ folder, and make a copy of the provided config sample file to config.ini 
+
+bc. cd protected/config/
+cp config.ini.sample config.ini
+
+* Edit the config file. Add your database credentials, change the cookie secret key, and set the correct host name (web.host property)
+
+__You should now be able to browse to your site (e.g. http://live.eschnou.com) and see the storytlr timeline._
+
+h2. Change your password !
+
+* A default user is created, with login: *admin* and password: *storytlr*. Change that password as soon as possible.
+
+h2. Updating Your Sources
+
+Storytlr doesn't automatically update itself, so you will need to help it out.
+
+The file **/protected/tools/update.php** is a command line PHP script that will update a single user's sources.
+
+To try it, run:
+
+bc. $ php5 protected/tools/update.php admin
+
+To make this update regularly, you'll need to set up a "cron job":http://www.unixgeeks.org/security/newbie/unix/cron-1.html, sometimes called a scheduled task by web hosts.
+
+There are various ways to set up a cron job, often your web host will provide a web based interface to create the job.
+
+Here is an example crontab that will run the update script every 15 minutes:
+bc. */15 * * * * /usr/bin/php5 /home/jmhobbs/storytlr/protected/tools/update.php admin
+
+Note that your cron job will differ, paths to PHP and your source code are dependent on the host.  Please check with your hosting company if you have trouble setting up a cron job.
+
+h2. Please note
+  * By default your site is a single user installation. Check the FAQ to change to a multi-user installation.
+  * By default registration to the site is closed. Check the FAQ to change to allow registration.
+  * If you have troubles, set debug = 1 in config.ini for error logging
