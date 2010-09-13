@@ -10,7 +10,7 @@ We have created two different stylesheets for the contents of the pages and the 
 
 h2. How to achieve certain goals
 
-If you are not a CSS guru yet, maybe these tips can help to get you started with a few basic customisations. If you want to learn more we suggest you have a look at the CSS tutorial of [http://www.webmonkey.com/tutorial/Mulders_Stylesheets_Tutorial Web Monkey].
+If you are not a CSS guru yet, maybe these tips can help to get you started with a few basic customisations. If you want to learn more we suggest you have a look at the CSS tutorial of "Web Monkey":http://www.webmonkey.com/tutorial/Mulders_Stylesheets_Tutorial.
 
 *Hide the title*
 
