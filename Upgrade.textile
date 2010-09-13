@@ -1,0 +1,42 @@
+__Upgrading to a newer storytlr version.__
+
+h1. Upgrade instructions
+
+Below are generic instructions on how to upgrade storytlr. This process should be straightforward but if you get into troubles, get in touch via the "the mailing list":http://groups.google.com/group/storytlr-discuss or search the "issues":http://github.com/storytlr/core/issues.
+
+h2. Backup
+
+It may all go wrong, so first make sure that you have a backup of the database and your current setup. 
+
+**Backup MySQL database**
+
+bc. mysqldump -u <username> -p storytlr | gzip > storytlr.sql.gz
+
+**Backup you current setup**
+
+bc. tar -cvzf storytlr-backup.tgz /path/to/storytlr/
+
+h2. Download and deploy the new release
+
+Navigate to the folder containing your storytlr setup, download the latest release and unpack it over the existing setup. This will overwrite files with new version but will not delete your own content and configuration.
+
+bc. cd /path/to/storytlr
+wget http://github.com/downloads/storytlr/core/storytlr-latest.tgz
+tar --strip-components=1 -zxv -f storytlr-latest.tgz 
+
+h2. Verify the permissions
+
+**If you are on bluehost or another similar shared host, you kan skip this section.**
+
+If you have a regular linux box, you need to make various folders wrote accessible to the www user. You could make the whole storytlr/ folder write accessible to the www user, but if you want to change permissions only of the absolutely minimum required folders, here is the list:
+* These must be always write accessible:
+** feeds/
+** protected/temp/
+** protected/logs/
+** protected/upload/
+* This one must be write accessible during the upgrade process:
+** protected/install
+
+h2. Database upgrade
+
+As soon as you visit your site, the database will be upgraded to support the new release. If there is any issue during the upgrade, your site will display some error messages. Take actions to correct and, if you get stuck, [[ ask for help|asking for help ]] !
