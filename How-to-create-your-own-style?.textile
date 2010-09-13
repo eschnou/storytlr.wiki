@@ -14,34 +14,32 @@ If you are not a CSS guru yet, maybe these tips can help to get you started with
 
 *Hide the title*
 
-bc. `h1.title { display: none; }`
+bc. h1.title { display: none; }
 
 *Hide the description*
 
-bc. `div.description { display: none; }`
+bc. div.description { display: none; }
 
 *Hide header image*
 
-bc. `div#header-wrapper { background-image: none; }`
+bc. div#header-wrapper { background-image: none; }
 
 *Change the width of the page content container*
 
 Use your desired width in pixels.
 
-bc. `div#page #left-column { width: 530px; }`
+bc. div#page #left-column { width: 530px; }
 
 *Change the width of the tab menu*
 
 Use your desired width in pixels. Please note that the number of displayed tabs is determined by the theme, the rest will be available in a popup. The Full Control theme displays 8 tabs.
 
 <pre><code>
-`// The width of the complete menu`
+// The width of the complete menu
+div.tabMenu, div.tabMenu table.tabMenu{ width: 500px; }
 
-`div.tabMenu, div.tabMenu table.tabMenu{ width: 500px; }`
-
-`// The width of the menu-items, if text does not fit it will become bigger`
-
-`table.tabMenu td.inactive, table.tabMenu td.active { width: 70px; }`
+// The width of the menu-items, if text does not fit it will become bigger
+table.tabMenu td.inactive, table.tabMenu td.active { width: 70px; }
 </code></pre>
 
 *Use default content container stylesheet*
