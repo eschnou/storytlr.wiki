@@ -2,24 +2,17 @@ __The storytlr short term roadmap and longer term thinking__
 
 h1. Short term roadmap
 
- * *0.9.3* - reliability
-   ** Fix as many bugs as possible
-   ** Removed unnecessary dependencies
-   ** Better support for different environments (subfolders, windows boxes, different paths..)
-
- * *0.9.4* - simplicity
+ * *1.0*
    * 5 minutes super smooth install, as simple as wordpress
    * Update procedure to make it easy to install upcoming releases
    * Cron-less mode which is 'enough' for basic one user setup
 
- * *0.9.5* - api
+ * *1.1*
    * A REST API (Probably AtomPub based) 
    * Support for Activitystreams output as atom feed and import
 
- * *0.9.6* - federated
+ * *1.2*
    * Implementation of the OStatus stack
-
- * *1.0* -  When all of the above is done and tested, we may as well bump the release number to 1.0 !
 
 h1. Longer term ideas
 
