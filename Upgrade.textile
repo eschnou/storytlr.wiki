@@ -41,8 +41,7 @@ h2. Database upgrade
 
 As soon as you visit your site, the database will be upgraded to support the new release. If there is any issue during the upgrade, your site will display some error messages. Take actions to correct and, if you get stuck, [[ ask for help|asking for help ]] !
 
-If the automated upgrade fails (e.g. you already had some custom plugins installed), you can try to upgrade manually. For this, just execute the scripts
-in /protected/install/database/update/00x/ manually in mysql.
+If the automated upgrade fails (e.g. you already had some custom plugins installed), you can try to upgrade manually. For this, just execute the scripts in /protected/install/database/update/00x/ manually in mysql.
 
 bc. mysql -u [user] -p -D [storytlr database] < [script name].sql
 
