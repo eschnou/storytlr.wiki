@@ -20,9 +20,9 @@ h1. User how to's
 
 h1. Developer how to's
 
-[[How to create new themes?]]
-[[How to create a new plugin?]]
-[[What is the roadmap?]]
+[[How to create new themes]]
+[[How to create a new plugin]]
+[[What is the roadmap]]
 
 h1. About
 
