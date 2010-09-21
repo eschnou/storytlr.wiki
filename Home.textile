@@ -12,11 +12,11 @@ h1. Installation
 
 h1. User how to's
 
-[[How to create your own style?]]
-[[How to use your own domain?]]
-[[How to integrate with Disqus?]]
-[[How to integrate with Twitter?]]
-[[How to integrate with a blog?]]
+[[How to create your own style]]
+[[How to use your own domain]]
+[[How to integrate with Disqus]]
+[[How to integrate with Twitter]]
+[[How to integrate with a blog]]
 
 h1. Developer how to's
 
