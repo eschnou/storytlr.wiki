@@ -20,7 +20,7 @@ h2. Download and deploy the new release
 
 Navigate to the folder containing your storytlr setup, download the latest release and unpack it over the existing setup. This will overwrite files with new version but will not delete your own content and configuration.
 
-bc. cd /path/to/storytlr
+bc. cd /path/to/storytlr.
 wget http://github.com/downloads/storytlr/core/storytlr-latest.tgz
 tar --strip-components=1 -zxv -f storytlr-latest.tgz 
 
@@ -40,3 +40,18 @@ If you have a regular linux box, you need to make various folders wrote accessib
 h2. Database upgrade
 
 As soon as you visit your site, the database will be upgraded to support the new release. If there is any issue during the upgrade, your site will display some error messages. Take actions to correct and, if you get stuck, [[ ask for help|asking for help ]] !
+
+If the automated upgrade fails (e.g. you already had some custom plugins installed), you can try to upgrade manually. For this, just execute the scripts
+in /protected/install/database/update/00x/ manually in mysql.
+
+bc. mysql -u [user] -p -D [storytlr database] < [script name].sql
+
+Then, you want to fix the database version number. Have a look in index.php, you will see the expected database version:
+
+bc. define("DATABASE_VERSION", "1");
+
+Now, you need to tell storytlr that your database is indeed at that version. Just create a file named 'version' in /protected/install/database with the version number.
+
+bc. echo 1 > version
+
+If it keeps on failing, you can always disable the database version check by setting the value AUTO_UPGRADE to false in index.php. Then, look in the logs for error messages and get in touch with us.
