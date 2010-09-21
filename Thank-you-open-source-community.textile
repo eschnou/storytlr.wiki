@@ -20,4 +20,5 @@ the contributors behind these projects !
 <li><a href="http://www.stickmanlabs.com">Accordion Javascript</a></li>
 <li><a href="http://code.google.com/p/calendardateselect">Calendar Date Select Javascript</a></li>
 <li><a href="http://www.pinvoke.com/">Pinvoke's Diagona Icons</a></li>
+<li><a href="http://twitteroauth.labs.poseurtech.com/connect.php">Twitter PHP OAuth library by @abraham</a></li>
 </ul>
