@@ -25,7 +25,7 @@ You'll need several things to run storytlr. If you are on a shared host like Blu
 
 On a CentOS/RedHat distribution, the following command will install all required packages:
 ```
-yum install httpd mysql-server php php-mcrypt php-mbstring php-gd php-mysql php-ZendFramework \n
+yum install httpd mysql-server php php-mcrypt php-mbstring php-gd php-mysql php-ZendFramework \
 php-ZendFramework-Db-Adapter-Pdo-Mysql php-ZendFramework-Feed php-ZendFramework-Service
 ```
 ## Download and unpack
