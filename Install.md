@@ -57,7 +57,7 @@ If you have a regular linux box, you need to make various folders write accessib
   * protected/logs/
   * protected/upload/
 * These must be write accessible during the install process (and any further upgrade process):
-  * protected/install
+  * protected/install/database
   * protected/config
 
 ## Prepare the database
