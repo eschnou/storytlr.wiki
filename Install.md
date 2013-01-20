@@ -37,13 +37,13 @@ php-ZendFramework-Db-Adapter-Pdo-Mysql php-ZendFramework-Feed php-ZendFramework-
 ```
 ssh <user@host>
 cd ~/public_html/live/
-wget https://github.com/storytlr/storytlr/tarball/master
+wget https://github.com/storytlr/storytlr/tarball/master -O storytlr.tar.gz
 ```
 
 * Extract the archive
 
 ```
-tar --strip-components=1 -zxv -f storytlr-*.tgz 
+tar --strip-components=1 -zxv -f storytlr.tar.gz 
 ```
 
 ## Change permissions
