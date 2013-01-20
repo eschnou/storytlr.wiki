@@ -1,63 +1,76 @@
-__Installing storytlr on your own system.__
-
-h1. Installation instructions
+# Installing storytlr on your own system
 
 Below are generic instructions on how to install storytlr. These instructions have been tested on a Bluehost box. Feel free to comment if you have issues with other providers and we'll update the instructions.
 
-h2. Need Help?
+## Need Help?
 
-If you need help, please use the "the mailing list":http://groups.google.com/group/storytlr-discuss or search the "issues":http://github.com/storytlr/core/issues.
+If you need help, please use the [the mailing list](http://groups.google.com/group/storytlr-discuss) or search the [issues](http://github.com/storytlr/storytlr/issues). If you use IRC, you can also check #storytlr on chat.freenode.net for real time discussion.
 
-If you use IRC, you can also check #storytlr on chat.freenode.net for real time discussion.
-
-h2. Check the Requirements
+## Check the Requirements
 
 You'll need several things to run storytlr. If you are on a shared host like Bluehost, this is already installed for you. If you are running your own linux/windows server, you'll have to instal lthem.
 
 * A web server running PHP and a MySQL database server
-  ** "Apache2":http://httpd.apache.org/
-  ** "PHP5":http://www.php.net/
-  ** "MySQL":http://www.mysql.com/
+  * [Apache2](http://httpd.apache.org/)
+  * [PHP5](http://www.php.net/)
+  * [MySQL](http://www.mysql.com/)
 * Additional PHP modules 
-  ** "mcrypt":http://www.php.net/manual/en/book.mcrypt.php
-  ** "PDO":http://www.php.net/manual/en/book.pdo.php
-  ** "Curl":http://php.net/manual/en/book.curl.php
+  * [mcrypt](http://www.php.net/manual/en/book.mcrypt.php)
+  * [mbstring](http://php.net/manual/en/book.mbstring.php)
+  * [gd](http://php.net/manual/en/book.mbstring.php)
+  * [PDO](http://www.php.net/manual/en/book.pdo.php)
+  * [Curl](http://php.net/manual/en/book.curl.php)
+* Additional PHP Libraries
+  * [Zend Framework 1.x](http://framework.zend.com/)
 
-If you install storytlr from the repository instead of a packaged release, then you will also need to download the "Zend Framework":http://framework.zend.com/ library and place it in your PHP include path.
-
-h2. Download and unpack
+On a CentOS/RedHat distribution, the following command will install all required packages:
+```
+yum install httpd mysql-server php php-mcrypt php-mbstring php-gd php-mysql php-ZendFramework \n
+php-ZendFramework-Db-Adapter-Pdo-Mysql php-ZendFramework-Feed php-ZendFramework-Service
+```
+## Download and unpack
 
 * Prepare the domain or subdomain in your bluehost cpanel. For example, you may want to create the subdomain *live.example.com*, and map it to the folder *public_html/live*.
 
 * Connect through SSH, navigate to that folder and download the storytlr package 
 
-bc. ssh <user@host>
+```
+ssh <user@host>
 cd ~/public_html/live/
-wget http://github.com/downloads/storytlr/core/storytlr-latest.tgz
+wget https://github.com/storytlr/storytlr/tarball/master
+```
 
 * Extract the archive
 
-bc. tar --strip-components=1 -zxv -f storytlr-latest.tgz 
+```
+tar --strip-components=1 -zxv -f storytlr-*.tgz 
+```
 
-h2.  Change permissions
+## Change permissions
 
 **If you are on bluehost or another similar shared host, you kan skip this section.**
 
-If you have a regular linux box, you need to make various folders wrote accessible to the www user. You could make the whole storytlr/ folder write accessible to the www user, but if you want to change permissions only of the absolutely minimum required folders, here is the list:
+If you have a regular linux box, you need to make various folders write accessible to the www user. You could make the whole storytlr/ folder write accessible to the www user, but if you want to change permissions only of the absolutely minimum required folders, here is the list:
 * These must be always write accessible:
-** feeds/
-** protected/temp/
-** protected/logs/
-** protected/upload/
+  * feeds/
+  * protected/temp/
+  * protected/logs/
+  * protected/upload/
 * These must be write accessible during the install process (and any further upgrade process):
-** protected/install
-** protected/config
+  * protected/install
+  * protected/config
 
-h2. Prepare the database
+## Prepare the database
 
 * Go to your cpanel, and create a new database (e.g. storytlr). Create a new user (e.g default), set a user password (e.g. `******`), and grant all privileges to that user of the storytlr database.
 
-h2. Configure storytlr
+If you are on your own system using the command line, you can use the mysql command line tool to configure the database:
+
+```
+mysql -e "create database storytlr;"
+mysql -e "grant all privileges on  storytlr.* to 'storytlr'@'localhost' identified by '<password>';"
+```
+## Configure storytlr
 
 * Open a browser and navigate to your site (e.g. http://live.example.com). You should be greeted by the storytlr install wizard.
 
@@ -69,7 +82,7 @@ h2. Configure storytlr
 
 * For your first steps unsing storytlr, you want want to check out our [[Getting started]] guide.
 
-h2. Updating Your Sources
+## Updating Your Sources
 
 Storytlr enable you to import data from other services (e.g. Twitter). This is a one-shot import. If you want to continuously check for new data and keep on updating your storytlr, you'll need a bit more configuration.
 
@@ -84,11 +97,14 @@ To make this update regularly, you'll need to set up a "cron job":http://www.uni
 There are various ways to set up a cron job, often your web host will provide a web based interface to create the job.
 
 Here is an example crontab that will run the update script every 15 minutes:
-bc. */15 * * * * /usr/bin/php5 /home/jmhobbs/storytlr/protected/tools/update.php admin
+```
+*/15 * * * * /usr/bin/php5 /home/jmhobbs/storytlr/protected/tools/update.php admin
+```
 
 Note that your cron job will differ, paths to PHP and your source code are dependent on the host.  Please check with your hosting company if you have trouble setting up a cron job.
 
-h2. Please note
+## Please note
+  
   * By default your site is a single user installation. Check the [[Frequently Asked Questions]] to change to a multi-user installation.
   * By default registration to the site is closed. Check the [[Frequently Asked Questions]] to change to allow registration.
   * If you have troubles, set debug = 1 in config.ini for error logging
