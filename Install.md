@@ -1,4 +1,4 @@
-# Installing storytlr on your own system
+# Installing Storytlr from sources/repository
 
 Below are generic instructions on how to install storytlr. These instructions have been tested on a Bluehost box. Feel free to comment if you have issues with other providers and we'll update the instructions.
 
