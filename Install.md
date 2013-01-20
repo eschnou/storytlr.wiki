@@ -70,6 +70,29 @@ If you are on your own system using the command line, you can use the mysql comm
 mysql -e "create database storytlr;"
 mysql -e "grant all privileges on  storytlr.* to 'storytlr'@'localhost' identified by '<password>';"
 ```
+
+## Configure your Apache Server
+
+* If you are on your own server, you probably need to add an entry in your Apache server pointing to your storytlr folder. 
+
+** Note that the content and location of this file will depend on your operating system. The following is a sample file for a CentOS/RedHat distribution, when Storytlr is installed in `/usr/share/storytlr`.
+
+```
+<VirtualHost *:80>
+	ServerSignature On
+	DocumentRoot /usr/share/storytlr
+	LogLevel warn
+	ErrorLog /var/log/httpd/storytlr_error.log
+	CustomLog /var/log/httpd/storytlr_access.log combined
+	<Directory /usr/share/storytlr>
+		Options FollowSymLinks
+		AllowOverride All
+		Order allow,deny
+		Allow from all
+	</Directory>
+</VirtualHost>
+```
+
 ## Configure storytlr
 
 * Open a browser and navigate to your site (e.g. http://live.example.com). You should be greeted by the storytlr install wizard.
