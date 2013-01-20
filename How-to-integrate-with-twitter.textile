@@ -2,7 +2,7 @@ Twitter now requires every client application to use OAuth for authenticating wi
 
 You need to the following parameters:
  * Application type: Browser
- * Callback url: http://<your domain>/admin/sns/callback
+ * Callback url: http://&lt;your domain&gt;/admin/sns/callback
  * Default Access Type: Read & Write
 
 Once you have a consumer key and consumer secret, add them to your config.ini file in the Twitter section.
