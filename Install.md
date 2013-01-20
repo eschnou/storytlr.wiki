@@ -90,7 +90,9 @@ The file **/protected/tools/update.php** is a command line PHP script that will 
 
 To try it, run:
 
-bc. $ php5 protected/tools/update.php <username>
+```
+$ php5 protected/tools/update.php <username>
+```
 
 To make this update regularly, you'll need to set up a "cron job":http://www.unixgeeks.org/security/newbie/unix/cron-1.html, sometimes called a scheduled task by web hosts.
 
