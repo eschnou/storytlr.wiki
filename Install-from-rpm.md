@@ -2,6 +2,12 @@
 
 The following tutorial explains you how to install Storytlr from the RPM package. This package automaticaly install all required dependencies and configure Storytlr in multi-user mode. If you want a private or single-user instance, you'll have to modify the default configuration in `/etc/storytlr/storytlr.conf`.
 
+## Add the storytlr repository
+
+```
+http://repo.storytlr.org/epel/6/x86_64/
+```
+
 ## Install storytlr and mysql
 
 By installing Storytlr from a RPM, all required dependencies will be installed for you. In addition, you must have a MySQL server. If not yet installed, then you should also install the mysql-server package.
