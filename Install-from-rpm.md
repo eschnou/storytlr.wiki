@@ -27,7 +27,7 @@ mysql -e "grant all privileges on  storytlr.* to 'storytlr'@'localhost' identifi
 
 ## Configure Storytlr
 
-Edit the file `/etc/storytlr/storytlr.conf` and insert your database credentials.
+Edit the file `/etc/storytlr/storytlr.conf` and insert your database credentials and fill the `web.host` entry with your hostname.
 
 ## Browse and start using storytlr
 
