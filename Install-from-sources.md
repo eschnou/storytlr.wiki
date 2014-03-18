@@ -126,7 +126,7 @@ Here is an example crontab that will run the update script every 15 minutes:
 */15 * * * * /usr/bin/php5 /home/jmhobbs/storytlr/protected/tools/update.php admin
 ```
 
-Note that your cron job will differ, paths to PHP and your source code are dependent on the host.  Please check with your hosting company if you have trouble setting up a cron job.
+Note that your cron job will differ, paths to PHP and your source code are dependent on the host.  Please check with your hosting company if you have trouble setting up a cron job. Sometimes hosting companies don’t allow you to set up a cron job. EasyCron(www.easycron.com) is a free and easy way to set up crons and have control over them. 
 
 ## Please note
   
