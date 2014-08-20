@@ -21,7 +21,7 @@ You'll need several things to run storytlr. If you are on a shared host like Blu
   * [PDO](http://www.php.net/manual/en/book.pdo.php)
   * [Curl](http://php.net/manual/en/book.curl.php)
 * Additional PHP Libraries
-  * [Zend Framework 1.x](http://framework.zend.com/)
+  * [Zend Framework 1.x](https://packages.zendframework.com/releases/ZendFramework-1.12.7/ZendFramework-1.12.7-minimal.tar.gz) !!! You need version 1.x, not 2.x.
 
 On a CentOS/RedHat distribution, the following command will install all required packages:
 ```
