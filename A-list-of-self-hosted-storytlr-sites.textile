@@ -1,5 +1,5 @@
 Have installed your own storytlr and proud of it ? Share it with us (and other storytlrs). Just edit this page !
-  * "http://meetelectrode.ml/
+  * "http://meetelectrode.ml/":http://meetelectrode.ml/
   * "http://korigans.net/life/":http://korigans.net/life/
   * "http://eschnou.com/":http://eschnou.com/
   * "http://seg.phault.net/":http://seg.phault.net/
